@@ -1,0 +1,226 @@
+---
+description: 
+globs: 
+alwaysApply: false
+---
+# Portfolio Website Generation Instructions
+
+## Overview
+Generate a simple, fluid, and highly appealing animated portfolio website for users who don't have extensive content yet. The website should be innovative, modern, and visually engaging while maintaining simplicity.
+
+## Core Requirements
+
+### 1. Technology Stack
+- **Framework**: Next.js 15+ with TypeScript
+- **Styling**: Tailwind CSS for responsive design
+- **Animation Libraries**: 
+  - Framer Motion for smooth animations
+  - GSAP for advanced animations (optional)
+  - Lottie React for micro-animations
+- **UI Components**: shadcn/ui for consistent design system
+- **Icons**: Lucide React or Heroicons
+
+### 2. Essential Sections
+Create a single-page layout with the following sections:
+
+#### Hero Section
+- **Content**: Name, professional title/tagline, and call-to-action
+- **Animations**: 
+  - Typewriter effect for name/title
+  - Floating particles or geometric shapes background
+  - Smooth fade-in animations on load
+  - Parallax scrolling effect
+
+#### About Section
+- **Content**: Brief professional summary (2-3 sentences)
+- **Animations**:
+  - Staggered text reveal on scroll
+  - Animated skill badges that appear on hover
+  - Subtle background pattern animations
+
+#### Skills/Technologies Section
+- **Content**: Tech stack and skills
+- **Animations**:
+  - Animated progress bars or skill meters
+  - Floating/rotating tech icons
+  - Hover effects with smooth transitions
+
+#### Projects Section (Placeholder-Friendly)
+- **Content**: 2-3 placeholder projects or coming soon cards
+- **Animations**:
+  - Card hover effects with elevation
+  - Image/mockup reveal animations
+  - Staggered grid layout animations
+
+#### Contact Section
+- **Content**: Email, social links, contact form
+- **Animations**:
+  - Animated contact icons
+  - Form field focus animations
+  - Send button micro-interactions
+
+### 3. Animation Guidelines
+
+#### Performance
+- Use `transform` and `opacity` for animations (GPU-accelerated)
+- Implement `will-change` property strategically
+- Add `reduced-motion` preferences support
+- Lazy load animations that are below the fold
+
+#### Animation Types
+- **Page Load**: Smooth entrance animations with stagger effects
+- **Scroll-Triggered**: Use Intersection Observer for scroll animations
+- **Hover Effects**: Subtle but responsive micro-interactions
+- **Transitions**: Smooth page/section transitions
+- **Background**: Ambient animations (particles, gradients, geometric shapes)
+
+#### Timing & Easing
+- Use natural easing curves (ease-out, ease-in-out)
+- Keep animations between 200-800ms for UI interactions
+- Use longer durations (1-2s) for entrance animations
+- Implement stagger delays of 100-200ms between elements
+
+### 4. Design Principles
+
+#### Visual Hierarchy
+- Use typography scale (headings: 2.5rem to 4rem, body: 1rem to 1.2rem)
+- Implement consistent spacing (4, 8, 16, 24, 32, 48, 64px grid)
+- Create clear focal points with animations and contrast
+
+#### Color Scheme
+- Implement dark/light mode toggle
+- Use a modern, minimal color palette (2-3 primary colors + neutrals)
+- Ensure high contrast for accessibility
+- Add accent colors for interactive elements
+
+#### Typography
+- Use 1-2 complementary fonts maximum
+- Implement font loading strategies
+- Ensure readability across all devices
+
+### 5. Interactive Elements
+
+#### Navigation
+- Smooth scroll navigation between sections
+- Active section highlighting in navigation
+- Mobile-friendly hamburger menu with animation
+- Floating/sticky navigation on scroll
+
+#### Micro-Interactions
+- Button hover states with elevation/color changes
+- Loading states for form submissions
+- Tooltip animations for additional information
+- Cursor follower effects (optional, for desktop)
+
+#### Responsive Behavior
+- Mobile-first approach
+- Touch-friendly interactions
+- Reduced animations on mobile for performance
+- Adaptive layouts for different screen sizes
+
+### 6. Content Strategy for Minimal Content
+
+#### Placeholder Content
+- Use engaging placeholder text that suggests future content
+- Include "Coming Soon" or "More Projects Loading" sections
+- Add newsletter signup or "Get Notified" for updates
+- Create anticipation with progress indicators
+
+#### Expandable Sections
+- Design modular components that can easily accommodate future content
+- Use grid systems that adapt to content quantity
+- Implement smooth expand/collapse animations for content sections
+
+### 7. Technical Implementation
+
+#### Performance Optimization
+- Implement lazy loading for images and heavy animations
+- Use CSS containment for animation performance
+- Minimize bundle size with dynamic imports
+- Optimize fonts and asset loading
+
+#### Code Structure
+- Create reusable animation components
+- Implement animation hooks for consistency
+- Use TypeScript for animation prop types
+- Create animation configuration files
+
+#### Accessibility
+- Respect `prefers-reduced-motion` settings
+- Ensure keyboard navigation works with animations
+- Maintain focus management during transitions
+- Provide alternative content for screen readers
+
+### 8. Example Animation Implementations
+
+#### Framer Motion Examples
+```typescript
+// Staggered container animation
+const containerVariants = {
+  hidden: { opacity: 0 },
+  visible: {
+    opacity: 1,
+    transition: {
+      staggerChildren: 0.1,
+      delayChildren: 0.2,
+    },
+  },
+};
+
+// Page entrance animation
+const pageVariants = {
+  initial: { opacity: 0, y: 20 },
+  in: { opacity: 1, y: 0 },
+  out: { opacity: 0, y: -20 },
+};
+```
+
+#### CSS Animation Classes
+```css
+/* Floating animation for background elements */
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-20px); }
+}
+
+/* Gradient background animation */
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+```
+
+### 9. File Structure
+```
+src/
+├── components/
+│   ├── ui/                 # shadcn/ui components
+│   ├── animations/         # Reusable animation components
+│   ├── sections/          # Page sections (Hero, About, etc.)
+│   └── layout/            # Layout components
+├── hooks/
+│   ├── useInView.ts       # Intersection Observer hook
+│   ├── useMousePosition.ts # Mouse tracking for cursor effects
+│   └── useScrollProgress.ts # Scroll progress tracking
+├── lib/
+│   ├── animations.ts      # Animation configurations
+│   └── utils.ts          # Utility functions
+└── styles/
+    └── globals.css       # Global styles and animations
+```
+
+### 10. Success Metrics
+- Page load time under 3 seconds
+- Smooth 60fps animations
+- Mobile-responsive design
+- High accessibility scores
+- Engaging user interactions that encourage exploration
+
+## Implementation Notes
+- Start with core sections and basic animations
+- Progressively enhance with more complex animations
+- Test on multiple devices and browsers
+- Gather feedback and iterate on animation timing
+- Keep the codebase maintainable for future content additions
+
