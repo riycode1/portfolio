@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react';
 
-import type { Metadata } from 'next';
+import type { Metadata, Viewport } from 'next';
 import localFont from 'next/font/local';
 
 import { ThemeProvider } from 'next-themes';
@@ -18,6 +18,13 @@ const geistMono = localFont({
     variable: '--font-geist-mono',
     weight: '100 900'
 });
+
+export const viewport: Viewport = {
+    width: 'device-width',
+    initialScale: 1,
+    maximumScale: 1,
+    userScalable: false,
+};
 
 export const metadata: Metadata = {
     title: 'Riya Mishra - IT Engineer & Data Science Enthusiast',

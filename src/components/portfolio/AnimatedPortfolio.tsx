@@ -16,15 +16,17 @@ export function AnimatedPortfolio() {
             initial="initial"
             animate="in"
             exit="out"
-            className="min-h-screen"
+            className="min-h-screen w-full overflow-x-hidden"
         >
             <AnimatedBackground />
             <Navigation />
-            <main>
-                <HeroSection />
-                <AboutSection />
-                <SkillsSection />
-                <ContactSection />
+            <main className="w-full">
+                <div className="w-full max-w-none">
+                    <HeroSection />
+                    <AboutSection />
+                    <SkillsSection />
+                    <ContactSection />
+                </div>
             </main>
         </motion.div>
     );

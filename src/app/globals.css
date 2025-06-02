@@ -199,6 +199,34 @@
   body {
     @apply bg-background text-foreground;
   }
+
+  /* Mobile viewport fixes */
+  html,
+  body {
+    width: 100%;
+    overflow-x: hidden;
+    position: relative;
+  }
+
+  /* Prevent zoom on mobile input focus */
+  input,
+  select,
+  textarea {
+    font-size: 16px;
+  }
+
+  /* Ensure proper mobile layout */
+  #__next {
+    width: 100%;
+    overflow-x: hidden;
+  }
+
+  /* Fix for mobile Safari viewport */
+  @supports (-webkit-touch-callout: none) {
+    .min-h-screen {
+      min-height: -webkit-fill-available;
+    }
+  }
 }
 
 /* Portfolio Animations */

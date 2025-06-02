@@ -182,10 +182,10 @@ export function ContactSection() {
                                     <div>
                                         <p className="font-medium text-gray-900 dark:text-gray-100">Email</p>
                                         <a
-                                            href="mailto:riya.mishra@email.com"
+                                            href="mailto:me@riyamishra.com.np"
                                             className="text-gray-600 dark:text-gray-400 hover:text-purple-600 dark:hover:text-purple-400 transition-colors"
                                         >
-                                            riya.mishra@email.com
+                                            me@riyamishra.com.np
                                         </a>
                                     </div>
                                 </motion.div>
@@ -212,7 +212,7 @@ export function ContactSection() {
                                     </div>
                                     <div>
                                         <p className="font-medium text-gray-900 dark:text-gray-100">Available For</p>
-                                        <p className="text-gray-600 dark:text-gray-400">Collaborations & Mentoring</p>
+                                        <p className="text-gray-600 dark:text-gray-400">Collaborations</p>
                                     </div>
                                 </motion.div>
                             </div>
@@ -222,7 +222,7 @@ export function ContactSection() {
                                 <p className="text-sm text-gray-600 dark:text-gray-400 mb-4">Connect with me on:</p>
                                 <div className="flex space-x-4">
                                     <motion.a
-                                        href="https://linkedin.com/in/riya-mishra"
+                                        href="https://www.linkedin.com/in/riya-mishra-757b7718b/"
                                         target="_blank"
                                         rel="noopener noreferrer"
                                         className="p-3 bg-blue-100 dark:bg-blue-900 text-blue-600 dark:text-blue-400 rounded-lg hover:bg-blue-200 dark:hover:bg-blue-800 transition-colors"
@@ -232,7 +232,7 @@ export function ContactSection() {
                                         <Linkedin className="h-5 w-5" />
                                     </motion.a>
                                     <motion.a
-                                        href="https://github.com/riya-mishra"
+                                        href="https://github.com/riycode1"
                                         target="_blank"
                                         rel="noopener noreferrer"
                                         className="p-3 bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 rounded-lg hover:bg-gray-200 dark:hover:bg-gray-600 transition-colors"
@@ -242,7 +242,7 @@ export function ContactSection() {
                                         <Github className="h-5 w-5" />
                                     </motion.a>
                                     <motion.a
-                                        href="mailto:riya.mishra@email.com"
+                                        href="mailto:me@riyamishra.com.np"
                                         className="p-3 bg-purple-100 dark:bg-purple-900 text-purple-600 dark:text-purple-400 rounded-lg hover:bg-purple-200 dark:hover:bg-purple-800 transition-colors"
                                         whileHover={{ scale: 1.1, rotate: 5 }}
                                         whileTap={{ scale: 0.95 }}

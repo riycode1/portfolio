@@ -176,39 +176,14 @@ Contact form submission endpoint.
 }
 ```
 
-## 🔧 Configuration
-
-### Email Templates
-Customize email templates in `src/lib/email.ts`:
-- HTML and text versions
-- Branded styling
-- Dynamic content
-
-### Form Validation
-Form validation rules in `src/components/sections/ContactSection.tsx`:
-- Required fields
-- Email format validation
-- Message length requirements
-- Real-time error feedback
-
-## 🎯 Future Enhancements
-
-- Database integration for contact submissions
-- Email notification system
-- Admin dashboard for managing contacts
-- Newsletter subscription
-- Blog section for educational content
-- Analytics integration
-- Performance monitoring
-
 ## 📞 Contact
 
 **Riya Mishra**
 - 📍 Kathmandu, Nepal
-- 📧 riya.mishra@email.com
-- 💼 Available for collaborations and mentoring
-- 🔗 [LinkedIn](https://linkedin.com/in/riya-mishra)
-- 🐱 [GitHub](https://github.com/riya-mishra)
+- 📧 me@riyamishra.com.np
+- 💼 Available for collaborations
+- 🔗 [LinkedIn](https://www.linkedin.com/in/riya-mishra-757b7718b/)
+- 🐱 [GitHub](https://github.com/riycode1)
 
 ## 🛠️ Development Notes
 
